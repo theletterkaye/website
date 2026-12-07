@@ -1,0 +1,128 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Nav from '../../../components/Nav.astro';
+import Footer from '../../../components/Footer.astro';
+import Section from '../../../components/Section.astro';
+---
+
+<BaseLayout
+  title="Books Connector License Agreement — Kaye Strategy"
+  description="End-user license agreement for Kaye Strategy Books Connector."
+  noindex={true}
+>
+
+  <Nav />
+
+  <main style="padding-top: var(--site-header-height);">
+
+    <section class="hero">
+      <div class="container">
+        <p class="label">Legal</p>
+        <h1>Books Connector End-User License Agreement</h1>
+        <p class="hero-sub">Kaye Strategy Books Connector · Last updated: December 7, 2026</p>
+      </div>
+    </section>
+
+    <Section variant="default" size="xl">
+      <div class="legal-content">
+
+        <h2>Agreement</h2>
+        <p>This End-User License Agreement ("Agreement") governs use of Kaye Strategy Books Connector ("the App"), proprietary software owned by Kaye Strategy, LLC ("the Company").</p>
+
+        <h2>License</h2>
+        <p>The App is licensed solely for the Company's internal use, to connect the Company's own QuickBooks Online company file for bookkeeping. No license is granted to any other person or business. The App is not sold, distributed, or offered to the public.</p>
+
+        <h2>Restrictions</h2>
+        <p>The App may not be copied, distributed, sublicensed, resold, or used to access any QuickBooks Online company other than the Company's own.</p>
+
+        <h2>Intuit and QuickBooks</h2>
+        <p>QuickBooks is a trademark of Intuit Inc. The App is not affiliated with, sponsored by, or endorsed by Intuit. Use of QuickBooks Online remains subject to Intuit's own terms of service.</p>
+
+        <h2>Data</h2>
+        <p>Data accessed through the App is handled as described in the <a href="/legal/books-connector/privacy">Books Connector Privacy Policy</a>.</p>
+
+        <h2>Termination</h2>
+        <p>This license ends when the App is disconnected from QuickBooks Online or when the Company stops using it. Disconnecting revokes the App's access immediately.</p>
+
+        <h2>Disclaimer of Warranties</h2>
+        <p>The App is provided "as is," without warranties of any kind, express or implied, including fitness for a particular purpose.</p>
+
+        <h2>Limitation of Liability</h2>
+        <p>To the fullest extent permitted by law, the Company is not liable for any indirect, incidental, or consequential damages arising from use of the App.</p>
+
+        <h2>Governing Law</h2>
+        <p>This Agreement is governed by the laws of the State of Illinois.</p>
+
+        <h2>Contact</h2>
+        <p>Questions about this Agreement can be sent through the <a href="/contact">contact page</a>.</p>
+
+      </div>
+    </Section>
+
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+  .hero {
+    background-color: var(--color-cream);
+    padding-block: var(--space-10) var(--space-12);
+  }
+
+  .hero h1 {
+    font-size: clamp(var(--text-3xl), 4vw, var(--text-4xl));
+    margin-top: var(--space-4);
+  }
+
+  .hero-sub {
+    font-size: var(--text-base);
+    color: var(--gray-500);
+    margin-top: var(--space-4);
+  }
+
+  .legal-content {
+    max-width: 720px;
+  }
+
+  .legal-content h2 {
+    font-size: var(--text-xl);
+    margin-top: var(--space-12);
+    margin-bottom: var(--space-4);
+  }
+
+  .legal-content h2:first-child {
+    margin-top: 0;
+  }
+
+  .legal-content h3 {
+    font-size: var(--text-lg);
+    margin-top: var(--space-8);
+    margin-bottom: var(--space-3);
+  }
+
+  .legal-content p {
+    margin-bottom: var(--space-4);
+    line-height: var(--leading-relaxed);
+  }
+
+  .legal-content ul {
+    margin-bottom: var(--space-4);
+    padding-left: var(--space-6);
+  }
+
+  .legal-content li {
+    margin-bottom: var(--space-2);
+    line-height: var(--leading-relaxed);
+  }
+
+  .legal-content a {
+    color: var(--color-forest);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .legal-content a:hover {
+    color: var(--color-gold);
+  }
+</style>

@@ -1,0 +1,137 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Nav from '../../../components/Nav.astro';
+import Footer from '../../../components/Footer.astro';
+import Section from '../../../components/Section.astro';
+---
+
+<BaseLayout
+  title="Books Connector Privacy Policy — Kaye Strategy"
+  description="How Kaye Strategy Books Connector handles QuickBooks data."
+  noindex={true}
+>
+
+  <Nav />
+
+  <main style="padding-top: var(--site-header-height);">
+
+    <section class="hero">
+      <div class="container">
+        <p class="label">Legal</p>
+        <h1>Books Connector Privacy Policy</h1>
+        <p class="hero-sub">Kaye Strategy Books Connector · Last updated: December 7, 2026</p>
+      </div>
+    </section>
+
+    <Section variant="default" size="xl">
+      <div class="legal-content">
+
+        <h2>Overview</h2>
+        <p>Kaye Strategy Books Connector ("the App") is a private, internal integration built by and for Kaye Strategy, LLC ("the Company"). It connects only to the Company's own QuickBooks Online company file. It is not offered, sold, or licensed to any other business or person.</p>
+
+        <h2>Information the App Accesses</h2>
+        <p>Through Intuit's official QuickBooks Online Accounting API, and only with the Company owner's authorization, the App accesses the Company's own accounting data, including:</p>
+        <ul>
+          <li>Chart of accounts</li>
+          <li>Expense, deposit, and transfer transactions</li>
+          <li>Vendor names</li>
+          <li>Financial reports such as profit and loss and balance sheet</li>
+        </ul>
+        <p>The App does not access any other QuickBooks company, and it does not collect information from customers, website visitors, or other third parties.</p>
+
+        <h2>How the Information Is Used</h2>
+        <p>The data is used solely for the Company's own bookkeeping: categorizing expenses, recording expense reimbursements, reconciling accounts, and preparing records for tax filing.</p>
+
+        <h2>Storage and Security</h2>
+        <ul>
+          <li>The App runs only on the Company owner's computer. There is no hosted server and no public user interface.</li>
+          <li>OAuth tokens and client credentials are stored in the operating system's secure credential store (macOS Keychain). They are never written to files or source code.</li>
+          <li>Working data is stored locally on an encrypted drive and is not copied to cloud storage or source control. Bank and card account numbers are truncated to the last four digits.</li>
+          <li>All communication with Intuit uses encrypted HTTPS connections.</li>
+        </ul>
+
+        <h2>AI Assistance</h2>
+        <p>The Company owner uses an AI assistant (Claude, by Anthropic) to help review and categorize transactions. Limited accounting data, such as dates, amounts, merchant names, and categories, may be processed by that assistant under the owner's account. Credentials and tokens are never shared with it.</p>
+
+        <h2>Sharing</h2>
+        <p>The Company does not sell, rent, or share data obtained through the App. Data may be provided to the Company's own tax preparer at the owner's direction, or disclosed where required by law.</p>
+
+        <h2>Retention and Deletion</h2>
+        <p>Data is kept as long as needed for bookkeeping and tax record-keeping requirements. Access can be revoked at any time by disconnecting the App in QuickBooks Online, which immediately invalidates its tokens. Locally stored tokens are deleted when the App is disconnected.</p>
+
+        <h2>Changes</h2>
+        <p>This policy may be updated from time to time. Changes will be posted on this page with a new revision date.</p>
+
+        <h2>Contact</h2>
+        <p>Questions about this policy can be sent through the <a href="/contact">contact page</a>.</p>
+
+      </div>
+    </Section>
+
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+  .hero {
+    background-color: var(--color-cream);
+    padding-block: var(--space-10) var(--space-12);
+  }
+
+  .hero h1 {
+    font-size: clamp(var(--text-3xl), 4vw, var(--text-4xl));
+    margin-top: var(--space-4);
+  }
+
+  .hero-sub {
+    font-size: var(--text-base);
+    color: var(--gray-500);
+    margin-top: var(--space-4);
+  }
+
+  .legal-content {
+    max-width: 720px;
+  }
+
+  .legal-content h2 {
+    font-size: var(--text-xl);
+    margin-top: var(--space-12);
+    margin-bottom: var(--space-4);
+  }
+
+  .legal-content h2:first-child {
+    margin-top: 0;
+  }
+
+  .legal-content h3 {
+    font-size: var(--text-lg);
+    margin-top: var(--space-8);
+    margin-bottom: var(--space-3);
+  }
+
+  .legal-content p {
+    margin-bottom: var(--space-4);
+    line-height: var(--leading-relaxed);
+  }
+
+  .legal-content ul {
+    margin-bottom: var(--space-4);
+    padding-left: var(--space-6);
+  }
+
+  .legal-content li {
+    margin-bottom: var(--space-2);
+    line-height: var(--leading-relaxed);
+  }
+
+  .legal-content a {
+    color: var(--color-forest);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .legal-content a:hover {
+    color: var(--color-gold);
+  }
+</style>
