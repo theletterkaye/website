@@ -1,0 +1,112 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import Section from '../../components/Section.astro';
+---
+
+<BaseLayout
+  title="Connect Books Connector — Kaye Strategy"
+  description="Connect or reconnect Kaye Strategy Books Connector to QuickBooks Online."
+  noindex={true}
+>
+
+  <Nav />
+
+  <main style="padding-top: var(--site-header-height);">
+
+    <section class="hero">
+      <div class="container">
+        <p class="label">Legal</p>
+        <h1>Connect to QuickBooks</h1>
+        <p class="hero-sub">Kaye Strategy Books Connector · Last updated: December 7, 2026</p>
+      </div>
+    </section>
+
+    <Section variant="default" size="xl">
+      <div class="legal-content">
+
+        <h2>Connect or reconnect</h2>
+        <p>Books Connector links only to Kaye Strategy, LLC's own QuickBooks Online company. Signing in below opens Intuit's secure authorization page, where the Company owner approves access.</p>
+        <p><a class="connect-btn" href="https://appcenter.intuit.com/connect/oauth2?client_id=AB7vjlfP9w085sQRfWZk2E5EIqJFx5gXexuqWxOJDgs7Pml07o&response_type=code&scope=com.intuit.quickbooks.accounting&redirect_uri=https%3A%2F%2Fdeveloper.intuit.com%2Fv2%2FOAuth2Playground%2FRedirectUrl&state=web-connect">Connect to QuickBooks</a></p>
+        <p>After approval, the connection is completed by the Company owner's local Books Connector tool, which stores the access credentials securely on the owner's computer.</p>
+      </div>
+    </Section>
+
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+  .hero {
+    background-color: var(--color-cream);
+    padding-block: var(--space-10) var(--space-12);
+  }
+
+  .hero h1 {
+    font-size: clamp(var(--text-3xl), 4vw, var(--text-4xl));
+    margin-top: var(--space-4);
+  }
+
+  .hero-sub {
+    font-size: var(--text-base);
+    color: var(--gray-500);
+    margin-top: var(--space-4);
+  }
+
+  .legal-content {
+    max-width: 720px;
+  }
+
+  .legal-content h2 {
+    font-size: var(--text-xl);
+    margin-top: var(--space-12);
+    margin-bottom: var(--space-4);
+  }
+
+  .legal-content h2:first-child {
+    margin-top: 0;
+  }
+
+  .legal-content h3 {
+    font-size: var(--text-lg);
+    margin-top: var(--space-8);
+    margin-bottom: var(--space-3);
+  }
+
+  .legal-content p {
+    margin-bottom: var(--space-4);
+    line-height: var(--leading-relaxed);
+  }
+
+  .legal-content ul {
+    margin-bottom: var(--space-4);
+    padding-left: var(--space-6);
+  }
+
+  .legal-content li {
+    margin-bottom: var(--space-2);
+    line-height: var(--leading-relaxed);
+  }
+
+  .legal-content a {
+    color: var(--color-forest);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .legal-content a:hover {
+    color: var(--color-gold);
+  }
+
+  .connect-btn {
+    display: inline-block;
+    padding: var(--space-3) var(--space-6);
+    background: var(--color-forest);
+    color: var(--color-cream) !important;
+    text-decoration: none !important;
+    border-radius: 6px;
+    font-weight: 600;
+  }
+</style>

@@ -1,0 +1,109 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import Section from '../../components/Section.astro';
+---
+
+<BaseLayout
+  title="Books Connector — Kaye Strategy"
+  description="Kaye Strategy Books Connector, an internal QuickBooks Online integration."
+  noindex={true}
+>
+
+  <Nav />
+
+  <main style="padding-top: var(--site-header-height);">
+
+    <section class="hero">
+      <div class="container">
+        <p class="label">Legal</p>
+        <h1>Books Connector</h1>
+        <p class="hero-sub">Kaye Strategy Books Connector · Last updated: December 7, 2026</p>
+      </div>
+    </section>
+
+    <Section variant="default" size="xl">
+      <div class="legal-content">
+
+        <h2>About</h2>
+        <p>Kaye Strategy Books Connector is a private, internal integration for Kaye Strategy, LLC. It connects the Company's own QuickBooks Online file to local bookkeeping tools for categorizing expenses, recording reimbursements, and preparing tax records.</p>
+        <p>It is not offered to other businesses, and there is no account to create.</p>
+
+        <h2>Connection</h2>
+        <ul>
+          <li><a href="/books-connector/connect">Connect or reconnect</a></li>
+          <li><a href="/books-connector/disconnected">Disconnecting</a></li>
+          <li><a href="/legal/books-connector/privacy">Privacy policy</a></li>
+          <li><a href="/legal/books-connector/eula">End-user license agreement</a></li>
+        </ul>
+      </div>
+    </Section>
+
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+  .hero {
+    background-color: var(--color-cream);
+    padding-block: var(--space-10) var(--space-12);
+  }
+
+  .hero h1 {
+    font-size: clamp(var(--text-3xl), 4vw, var(--text-4xl));
+    margin-top: var(--space-4);
+  }
+
+  .hero-sub {
+    font-size: var(--text-base);
+    color: var(--gray-500);
+    margin-top: var(--space-4);
+  }
+
+  .legal-content {
+    max-width: 720px;
+  }
+
+  .legal-content h2 {
+    font-size: var(--text-xl);
+    margin-top: var(--space-12);
+    margin-bottom: var(--space-4);
+  }
+
+  .legal-content h2:first-child {
+    margin-top: 0;
+  }
+
+  .legal-content h3 {
+    font-size: var(--text-lg);
+    margin-top: var(--space-8);
+    margin-bottom: var(--space-3);
+  }
+
+  .legal-content p {
+    margin-bottom: var(--space-4);
+    line-height: var(--leading-relaxed);
+  }
+
+  .legal-content ul {
+    margin-bottom: var(--space-4);
+    padding-left: var(--space-6);
+  }
+
+  .legal-content li {
+    margin-bottom: var(--space-2);
+    line-height: var(--leading-relaxed);
+  }
+
+  .legal-content a {
+    color: var(--color-forest);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .legal-content a:hover {
+    color: var(--color-gold);
+  }
+</style>
