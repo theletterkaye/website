@@ -1,0 +1,192 @@
+---
+// Family race-day guide for the Club Wolverine December Invite (Dec 11-13, 2026).
+// Hidden: noindex, out of the sitemap (matches the '/swim' prefix in
+// astro.config.mjs), linked from nowhere. Shared only in the family chat.
+// Take down after the meet.
+
+type Race = { time: string; kid: 'Afton' | 'Leila'; event: string; heat: string; best: string; seed: string; finals: [string, string] };
+type Final = { time: string; event: string; why: string };
+
+const VL: [string, string] = ['vl', 'Very likely'];
+const LK: [string, string] = ['lk', 'Likely'];
+const LS: [string, string] = ['ls', 'Long shot'];
+const UN: [string, string] = ['no', 'Unlikely'];
+const NO: [string, string] = ['no', 'No'];
+
+const days: { day: string; races: Race[]; note?: string; finalsTitle: string; finals: Final[] }[] = [
+  {
+    day: 'Saturday, December 12',
+    races: [
+      { time: '9:30 AM', kid: 'Leila', event: '50 Butterfly', heat: 'Heat 1 of 10', best: 'Best 50.10', seed: 'Seed 44th of 46', finals: UN },
+      { time: '10:38 AM', kid: 'Afton', event: '100 Breaststroke', heat: 'Heat 4 of 5', best: 'Best 1:15.93', seed: 'Seed 11th of 22', finals: VL },
+      { time: '10:44 AM', kid: 'Leila', event: '100 Freestyle', heat: 'Heat 2 of 10', best: 'Best 1:22.44', seed: 'Seed 38th of 48', finals: UN },
+      { time: '11:35 AM', kid: 'Afton', event: '200 IM', heat: 'Heat 2 of 4', best: 'Best 2:35.59', seed: 'Seed 15th of 19', finals: LK },
+      { time: '11:46 AM', kid: 'Leila', event: '50 Backstroke', heat: 'Heat 2 of 8', best: 'Best 45.02', seed: 'Seed 33rd of 40', finals: UN },
+      { time: '12:45 to 1:05 PM', kid: 'Afton', event: '500 Freestyle', heat: 'Last boys heat', best: 'First 500', seed: 'Unseeded', finals: NO },
+    ],
+    note: "500 Free: this is Afton's first one, so he's in the slowest heat near the end of the session. Only the top 8 overall swim it again at night, so this is his one swim of it.",
+    finalsTitle: 'Saturday night finals (if Afton qualifies)',
+    finals: [
+      { time: '6:35 PM', event: '100 Breaststroke final', why: 'Seeded 11th of 22 boys aged 13-14, well inside the top 16. Should make the B final (places 9 to 16).' },
+      { time: '7:17 PM', event: '200 IM final', why: "Seeded 15th of 19 boys aged 13-14, and his best time is about 9 seconds faster than the 16th seed's. Very likely as long as it's a clean swim." },
+    ],
+  },
+  {
+    day: 'Sunday, December 13',
+    races: [
+      { time: '9:30 AM', kid: 'Leila', event: '100 Backstroke', heat: 'Heat 1 of 8', best: 'Best 1:42.97', seed: 'Seed 36th of 39', finals: UN },
+      { time: '9:55 AM', kid: 'Afton', event: '100 Backstroke', heat: 'Heat 5 of 7', best: 'Best 1:14.35', seed: 'Seed 22nd of 31', finals: LS },
+      { time: '10:28 AM', kid: 'Leila', event: '50 Freestyle', heat: 'Heat 2 of 9', best: 'Best 35.35', seed: 'Seed 33rd of 43', finals: UN },
+      { time: '10:40 AM', kid: 'Afton', event: '50 Freestyle', heat: 'Heat 6 of 9', best: 'Best 29.35', seed: 'Seed 25th of 35', finals: UN },
+      { time: '11:00 AM', kid: 'Leila', event: '100 IM', heat: 'Heat 2 of 8', best: 'Best 1:37.69', seed: 'Seed 34th of 41', finals: UN },
+      { time: '12:08 PM', kid: 'Afton', event: '50 Breaststroke', heat: 'Heat 4 of 5', best: 'Best 35.46', seed: 'Seed 10th of 18', finals: VL },
+    ],
+    finalsTitle: 'Sunday night finals (if Afton qualifies)',
+    finals: [
+      { time: '5:58 PM', event: '100 Backstroke final', why: "Seeded 22nd of 31; he'd need a big drop to crack the top 16." },
+      { time: '6:23 PM', event: '50 Freestyle final', why: 'Seeded 25th of 35. Unlikely.' },
+      { time: '7:41 PM', event: '50 Breaststroke final', why: "Seeded 10th of 18, with room to spare for the top 16. <b>We may scratch this final and start the drive home</b>, depending on how close he is to his Regionals time, or if he already makes it that morning. We'll decide by early afternoon." },
+    ],
+  },
+];
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#132217" />
+    <title>Club Wolverine Invite: family guide</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="stylesheet" href="https://use.typekit.net/gvu8enl.css" />
+    <style is:global>
+      :root {
+        --ink: #12181B; --forest: #132217; --gold: #996116; --gold-dk: #7d5013;
+        --blush: #D1C6BE; --cream: #F7F7F5; --sand: #EFEBE6; --muted: #4f585b;
+        --ff-head: 'scale-variable', sans-serif;
+        --ff-body: 'freight-sans-pro', 'mr-eaves-modern', sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html, body { background: var(--cream); margin: 0; }
+      body { font-family: var(--ff-body); color: var(--ink); font-size: 18px; line-height: 1.45; font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; -webkit-text-size-adjust: 100%; }
+      main { max-width: 760px; margin: 0 auto; padding: 22px 18px 40px; }
+      header { border-bottom: 1px solid var(--blush); padding-bottom: 14px; margin-bottom: 16px; }
+      header img { height: 22px; display: block; margin-bottom: 18px; }
+      .eyebrow { font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em; font-size: 12px; color: var(--gold-dk); margin-bottom: 6px; }
+      h1 { font-family: var(--ff-head); font-weight: 400; font-size: 34px; letter-spacing: 0.02em; margin: 0; line-height: 1.08; }
+      .sub { color: var(--muted); margin-top: 6px; }
+      h2 { font-family: var(--ff-head); font-weight: 400; font-size: 25px; letter-spacing: 0.02em; margin: 30px 0 4px; }
+      h2 span { border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
+      h3 { font-family: var(--ff-head); font-weight: 400; font-size: 19px; letter-spacing: 0.02em; margin: 22px 0 8px; }
+      .meta { font-size: 15px; color: var(--muted); margin: 8px 0 10px; }
+      .card { background: var(--sand); border-radius: 6px; padding: 14px 16px; margin-bottom: 10px; }
+      .lbl { display: block; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; font-size: 12px; color: var(--gold-dk); margin-bottom: 4px; }
+      .small { font-size: 15px; color: var(--muted); }
+      .callout { background: var(--forest); color: var(--cream); border-radius: 6px; padding: 12px 16px; margin: 12px 0; }
+      .callout b { color: #E2C08F; font-weight: 600; }
+      .callout.soft { background: var(--sand); color: var(--ink); }
+      .callout.soft b { color: var(--gold-dk); }
+      a { color: var(--gold-dk); }
+      b { font-weight: 600; }
+      .races { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--blush); }
+      .race { display: grid; grid-template-columns: 78px 1fr auto; gap: 2px 12px; padding: 11px 2px; border-bottom: 1px solid var(--blush); align-items: baseline; }
+      .race .t { font-weight: 600; font-size: 16px; }
+      .race .kid { display: block; font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; }
+      .race .evn { display: block; font-size: 19px; }
+      .race .kid { font-weight: 700; }
+      .race .stats { grid-column: 2 / 4; font-size: 14.5px; color: var(--muted); }
+      .Afton { color: var(--forest); }
+      .Leila { color: var(--gold-dk); }
+      .pill { display: inline-block; padding: 1px 10px; border-radius: 12px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+      .vl { background: #D5DED6; color: var(--forest); }
+      .lk { background: #EAD9BE; color: var(--gold-dk); }
+      .ls { background: #E8E0DA; color: #6b5547; }
+      .no { background: #E6E6E1; color: #5f6568; }
+      .final { padding: 10px 2px; border-bottom: 1px solid var(--blush); }
+      .final .top { display: flex; gap: 12px; font-weight: 600; }
+      .final .why { font-size: 15.5px; color: #333b3e; margin-top: 2px; }
+      ul { padding-left: 20px; margin: 8px 0; }
+      li { margin: 7px 0; }
+      li::marker { color: var(--gold); }
+      footer { margin-top: 32px; padding-top: 12px; border-top: 1px solid var(--blush); font-size: 14px; color: var(--muted); display: flex; justify-content: space-between; }
+      @media (min-width: 640px) { h1 { font-size: 42px; } .race { grid-template-columns: 120px 1fr auto; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="/kaye-logo-copper.png" alt="" />
+        <div class="eyebrow">Family race-day guide &middot; Dec 11 to 13, 2026</div>
+        <h1>Club Wolverine December Invite</h1>
+        <div class="sub">Where and when to watch Afton &amp; Leila</div>
+      </header>
+
+      <div class="card">
+        <span class="lbl">Where</span>
+        Brighton High School pool<br />
+        <a href="https://maps.apple.com/?q=7878+Brighton+Road,+Brighton,+MI+48116">7878 Brighton Road, Brighton, MI 48116</a><br />
+        <span class="small">Brand-new facility. <a href="https://www.gomotionapp.com/czmscw/UserFiles/Image/QuickUpload/brighton-pool-star_035720.jpg">Parking &amp; entrance map</a> (the star is the pool).</span>
+      </div>
+      <div class="card">
+        <span class="lbl">The short version</span>
+        Come Saturday and/or Sunday morning: both kids swim 3 races each day between <b>9:30 AM and about 12:30 PM</b>. Afton will very likely swim again at <b>Saturday night finals</b>, and possibly Sunday night. Admission is free.
+      </div>
+
+      <div class="callout"><b>All times are Eastern.</b> Brighton is one hour ahead of St. Charles, so a 9:30 AM race is 8:30 AM Chicago time.</div>
+      <div class="callout soft"><b>Relays are still TBD.</b> Either kid (or both) could be added to a relay on Friday night (relays start at 6:15 PM) or at Saturday night finals (relays start at 5:15 PM). We won't know until Friday morning, and we'll update this page as soon as we hear.</div>
+
+      {days.map((d) => (
+        <section>
+          <h2><span>{d.day}</span></h2>
+          <div class="meta">Swimmer warm-ups 8:00 AM &middot; Racing starts 9:30 AM &middot; Finals session starts 5:15 PM</div>
+          <ul class="races">
+            {d.races.map((r) => (
+              <li class="race">
+                <span class="t">{r.time}</span>
+                <span class="ev"><span class={`kid ${r.kid}`}>{r.kid}</span><span class="evn">{r.event}</span></span>
+                <span class={`pill ${r.finals[0]}`}>{r.finals[1]}</span>
+                <span class="stats">{r.heat} &middot; {r.best} &middot; {r.seed}</span>
+              </li>
+            ))}
+          </ul>
+          {d.note && <p class="small">{d.note}</p>}
+          <h3>{d.finalsTitle}</h3>
+          {d.finals.map((f) => (
+            <div class="final">
+              <div class="top"><span>{f.time}</span><span class="Afton">Afton</span><span>{f.event}</span></div>
+              <div class="why" set:html={f.why} />
+            </div>
+          ))}
+        </section>
+      ))}
+
+      <h2><span>How finals work</span></h2>
+      <ul>
+        <li>Swimmers aged 11 to 14 race together in the morning, then get split into 11-12 and 13-14 for the night finals. The <b>top 16 in each age group</b> come back that evening: places 9 to 16 swim the B final, then 1 to 8 swim the A final.</li>
+        <li>Afton races in the 13-14 group and Leila in the 11-12 group. Each finals event has 4 heats, usually 11-12 first and then 13-14, so Afton's heat should be in the second half of each event.</li>
+        <li>Finals are confirmed once morning results are posted, usually within the hour. Coach Jon will confirm, and we'll let you know.</li>
+        <li>Top 3 in each event get medals. There's no medal ceremony.</li>
+        <li><b>Leila's weekend is about best times.</b> She's dropping fast this fall: since July she's taken about 5 seconds off her 100 Free and 100 IM. The girls making finals in her age group are mostly 12-year-olds, so this is a great meet to watch her climb.</li>
+        <li><b>Afton is going after his Regionals times in breaststroke.</b> The Illinois Regionals qualifying times are <b>33.39 in the 50 Breast</b> (his best is 35.46) and <b>1:14.19 in the 100 Breast</b> (his best is 1:15.93). He gets two shots at each, in prelims and again in finals, so those are the races to cheer loudest for.</li>
+      </ul>
+
+      <h2><span>Before you go</span></h2>
+      <ul>
+        <li><b>Admission is free.</b> There's no program to buy. Heat sheets will be posted in the spectator area, so snap a photo of the posted sheet when you arrive.</li>
+        <li><b>Bring cash</b> for concessions, which will be open all three days.</li>
+        <li><b>Snacks are fine, but no food or drinks in the stands.</b> The meet rules don't allow any food or drinks in the spectator area, so plan to eat in the hallway, outside, or in the car.</li>
+        <li><b>Seating is still unknown.</b> It's a brand-new facility and nobody knows yet what the stands will be like. Bring a <b>bleacher seat</b> and keep a <b>camping chair</b> in the car just in case.</li>
+        <li><b>Dress in layers.</b> Pool decks are hot and humid, so wear a T-shirt under your winter layers.</li>
+        <li><b>Wear SCST colors:</b> swimmers wear the blue team shirt on Saturday and the white 2026-27 shirt on Sunday.</li>
+        <li><b>Arrive 15 to 20 minutes before</b> the race you want to see. Meets often run ahead of schedule, and the morning sessions finish around 12:30 to 1:00 PM.</li>
+        <li><b>Results:</b> official results will be posted on <a href="https://www.miswim.org">miswim.org</a> after the meet, and we'll share times as they come in.</li>
+      </ul>
+
+      <h2><span>About these numbers</span></h2>
+      <p class="small">Seed place is each kid's rank in their age group, which is what decides finals (top 16 come back at night). Best times, seed places and heats come from the 12/8 psych sheet, and start times from the meet's session report, so the order could shift slightly after scratches. Heats can run a few minutes early or late.</p>
+
+      <footer><span>Go SCST!</span><span>Prepared by Kaye</span></footer>
+    </main>
+  </body>
+</html>
