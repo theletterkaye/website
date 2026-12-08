@@ -92,6 +92,9 @@ const days: { day: string; races: Race[]; note?: string; finalsTitle: string; fi
       .races { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--blush); }
       .race { display: grid; grid-template-columns: 78px 1fr auto; gap: 2px 12px; padding: 11px 2px; border-bottom: 1px solid var(--blush); align-items: baseline; }
       .race .t { font-weight: 600; font-size: 16px; }
+      .race.head { padding: 7px 2px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; font-size: 11.5px; color: var(--cream); background: var(--forest); border-radius: 4px 4px 0 0; }
+      .race.head span:first-child { padding-left: 8px; }
+      .race.head span:last-child { padding-right: 8px; text-align: right; }
       .race .kid { display: block; font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; }
       .race .evn { display: block; font-size: 19px; }
       .race .kid { font-weight: 700; }
@@ -141,6 +144,7 @@ const days: { day: string; races: Race[]; note?: string; finalsTitle: string; fi
           <h2><span>{d.day}</span></h2>
           <div class="meta">Swimmer warm-ups 8:00 AM &middot; Racing starts 9:30 AM &middot; Finals session starts 5:15 PM</div>
           <ul class="races">
+            <li class="race head" aria-hidden="true"><span>Time</span><span>Swimmer &amp; event</span><span>Finals?</span></li>
             {d.races.map((r) => (
               <li class="race">
                 <span class="t">{r.time}</span>
